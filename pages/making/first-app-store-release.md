@@ -1,5 +1,5 @@
 ---
-title: 初めて App Store にアプリを出すまでにやったこと
+title: 初めて App Store にアプリを出すまでにやったこと
 date: 2026-12-17
 author: honbin
 authorUrl: https://honb.in
