@@ -329,6 +329,10 @@ main > .band:last-child {
   border-bottom: 1px solid var(--line);
   font-size: 1.25rem;
 }
+.prose h3 {
+  margin: 2rem 0 0.5rem;
+  font-weight: 700;
+}
 .prose ul {
   margin: 0 0 1rem;
   padding-left: 1.25rem;
