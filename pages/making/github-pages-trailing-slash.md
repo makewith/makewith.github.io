@@ -27,7 +27,7 @@ GitHub Pages は、`/making` なら `making.html` を返してくれますが、
 
 開発中に気づけなかったのは、開発サーバーが `/about/` を `/about` へリダイレクトしていたからです。スラッシュを付けても付けなくても、ページが開けていました。
 
-実際の GitHub Pages でどうなるのか確かめるため、2 通りのファイル構成を比べられるサンプルを [GitHub](https://github.com/honbin/github-pages-trailing-slash) につくりました。`posts` というページで比べると、こうなります。
+実際の GitHub Pages でどうなるのか確かめるため、2通りのファイル構成を比べられるサンプルを [GitHub](https://github.com/honbin/github-pages-trailing-slash) につくりました。`posts` というページで比べると、こうなります。
 
 | ファイル構成 | `/posts` | `/posts/` |
 |---|---|---|
@@ -53,11 +53,11 @@ done
 
 同じ報告は見当たらなかったので、Void のリポジトリに [issue](https://github.com/voidzero-dev/void/issues/638) を出してみました。
 
-提案したのは 2 つです。ページを `posts/index.html` の形で書き出す設定を加えることと、開発サーバーのリダイレクトの向きをその設定に合わせること。上のサンプルの結果も添えておきました。
+提案したのは2つです。ページを `posts/index.html` の形で書き出す設定を加えることと、開発サーバーのリダイレクトの向きをその設定に合わせること。上のサンプルの結果も添えておきました。
 
 ## Void 1.7.0 で設定ひとつに
 
-そして、11 月 9 日に出た Void 1.7.0 で、`routing.trailingSlash` という設定が入りました。
+そして、11月9日に出た Void 1.7.0 で、`routing.trailingSlash` という設定が入りました。
 
 ```ts
 export default defineConfig({
@@ -68,9 +68,9 @@ export default defineConfig({
 
 これだけで、ページが `making/index.html` の形で書き出されます。開発サーバーでも、スラッシュなしの URL からスラッシュ付きの URL へリダイレクトされるようになりました。
 
-issue で提案した 2 つの変更は、どちらも入っています。設定の名前や置き場所は、最終的に `routing` の下に `trailingSlash` を置く形に落ち着きました。
+issue で提案した2つの変更は、どちらも入っています。設定の名前や置き場所は、最終的に `routing` の下に `trailingSlash` を置く形に落ち着きました。
 
-さっそく切り替えて、回避策を入れていたときの出力と比べてみました。726 個のファイルすべてで、ファイル名も内容も同じ。これで CI の回避策も[取り除けました](https://github.com/makewith/makewith.github.io/commit/61ff519c030aab51f9677d7be509875429ce84a0)。公開したサイトでも `/making/` が開けること、`/making` が `/making/` へ転送されることを確認しています。
+さっそく切り替えて、回避策を入れていたときの出力と比べてみました。726個のファイルすべてで、ファイル名も内容も同じ。これで CI の回避策も[取り除けました](https://github.com/makewith/makewith.github.io/commit/61ff519c030aab51f9677d7be509875429ce84a0)。公開したサイトでも `/making/` が開けること、`/making` が `/making/` へ転送されることを確認しています。
 
 ビルド後に HTML を移す必要もなくなって、Void 本体の設定だけで済むようになったのはうれしいですね。
 
