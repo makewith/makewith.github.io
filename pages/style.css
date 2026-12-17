@@ -52,6 +52,13 @@ h3,
   margin: 0.25rem 0 0.75rem;
   font-size: 1.125rem;
 }
+.record-title,
+.article-head h1 {
+  text-wrap: balance;
+}
+:is(.record-title, .article-head h1):lang(ja) {
+  word-break: auto-phrase;
+}
 h2 a,
 h3 a {
   text-decoration: none;
