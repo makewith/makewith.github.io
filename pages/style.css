@@ -25,6 +25,7 @@
 }
 body {
   margin: 0;
+  overflow-x: clip;
   background: var(--bg);
   color: var(--fg);
   font-family: var(--sans);
@@ -164,11 +165,32 @@ pre {
 }
 
 .hero {
+  position: relative;
+  isolation: isolate;
   display: grid;
-  grid-template-columns: 1fr 1.1fr;
-  gap: 2.5rem;
+  grid-template-columns: minmax(0, 32rem);
   align-items: center;
-  padding-bottom: 2rem;
+  min-height: 30rem;
+  padding: 4rem 0;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 50%;
+  z-index: -1;
+  width: 100vw;
+  transform: translateX(-50%);
+  background:
+    linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--bg) 88%, transparent) 0%,
+      color-mix(in srgb, var(--bg) 82%, transparent) max(50%, 36rem),
+      color-mix(in srgb, var(--bg) 30%, transparent) 100%
+    ),
+    var(--hero-image) center / cover;
+}
+.hero + .band {
+  border-top: 0;
 }
 /* The brand's display weight, as on makerbee.jp. */
 .hero h1 {
@@ -401,16 +423,12 @@ main > .band:last-child {
 }
 
 @media (max-width: 720px) {
-  .hero,
   .feature {
     grid-template-columns: 1fr;
   }
   .row {
     grid-template-columns: minmax(0, 1fr) 6rem;
     gap: 1rem;
-  }
-  .hero-photo {
-    order: -1;
   }
   br.wide-only {
     display: none;

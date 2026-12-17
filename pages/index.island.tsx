@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import Photo from "#src/components/Photo";
 import RecordRow from "#src/components/RecordRow";
 import RecordText from "#src/components/RecordText";
@@ -13,7 +14,7 @@ const listed = records.slice(featured ? 1 : 0, 4);
 export default function HomePage() {
   return (
     <main>
-      <section className="hero">
+      <section className="hero" style={{ "--hero-image": `url(${placeImage})` } as CSSProperties}>
         <div className="hero-text">
           <h1>
             {taglineLines[0]}
@@ -30,13 +31,6 @@ export default function HomePage() {
             </p>
           </div>
         </div>
-        <Photo
-          className="hero-photo"
-          src={placeImage}
-          alt="机を囲んで、参加者がそれぞれノートパソコンで作業している様子"
-          ratio="4 / 3"
-          eager
-        />
       </section>
 
       {latest && (
