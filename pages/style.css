@@ -57,7 +57,7 @@ h3,
 .article-head h1 {
   text-wrap: balance;
 }
-:is(.record-title, .article-head h1, .prose p, .feature-body > p, .row p):lang(ja) {
+:is(.record-title, .article-head h1):lang(ja) {
   word-break: auto-phrase;
 }
 h2 a,
