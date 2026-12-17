@@ -199,8 +199,10 @@ pre {
   font-weight: 700;
 }
 .lead {
-  color: var(--muted);
-  font-size: 0.9375rem;
+  font-size: 1rem;
+}
+.phrase {
+  display: inline-block;
 }
 
 .band {
@@ -429,9 +431,6 @@ main > .band:last-child {
   .row {
     grid-template-columns: minmax(0, 1fr) 6rem;
     gap: 1rem;
-  }
-  br.wide-only {
-    display: none;
   }
   .nav {
     gap: 1.25rem;

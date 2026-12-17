@@ -22,12 +22,14 @@ export default function HomePage() {
             {taglineLines[1]}
           </h1>
           <div className="lead">
-            <p>何かをつくりたい。少しずつつくっている。</p>
+            <p>
+              <span className="phrase">何かをつくりたい。</span>
+              <span className="phrase">少しずつ、つくっている。</span>
+            </p>
             <p>ときには、つくれない時期もある。</p>
             <p>
-              それぞれのペースで、つくることを続けられる場所を
-              <br className="wide-only" />
-              目指しています。
+              <span className="phrase">それぞれのペースで、</span>
+              <span className="phrase">つくり続けられる場所に。</span>
             </p>
           </div>
         </div>
