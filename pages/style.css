@@ -346,6 +346,15 @@ main > .band:last-child {
 .prose h1 {
   margin: 0.25rem 0 1.5rem;
 }
+.prose video {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 1.5rem 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--photo);
+}
 .article-head {
   margin-bottom: 1.5rem;
 }
