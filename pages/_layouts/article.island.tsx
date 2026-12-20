@@ -3,6 +3,7 @@ import { useFrontmatter } from "@void/md";
 import SiteFrame from "#src/components/SiteFrame";
 import RecordMeta from "#src/components/RecordMeta";
 import Tags from "#src/components/Tags";
+import Phrases from "#src/components/Phrases";
 import { readRecord } from "#src/record-frontmatter";
 import "../style.css";
 
@@ -14,7 +15,9 @@ export default function ArticleLayout({ children }: { children: ReactNode }) {
       <main>
         <article className="prose">
           <header className="article-head">
-            <h1>{record.title}</h1>
+            <h1>
+              <Phrases text={record.title} />
+            </h1>
             <RecordMeta date={record.date} author={record.author} />
             <Tags tags={record.tags} />
           </header>

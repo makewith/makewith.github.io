@@ -58,7 +58,8 @@ h3,
   text-wrap: balance;
 }
 :is(.record-title, .article-head h1):lang(ja) {
-  word-break: auto-phrase;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 h2 a,
 h3 a {
