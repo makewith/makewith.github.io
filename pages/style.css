@@ -659,6 +659,9 @@ main > .band:last-child {
   font-size: 0.75rem;
   letter-spacing: 0.08em;
 }
+.work-by a {
+  text-decoration: none;
+}
 .work-line .work-by {
   grid-column: 3;
   grid-row: 2;

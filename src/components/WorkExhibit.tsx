@@ -1,4 +1,5 @@
 import type { WorkSummary } from "../works";
+import AuthorName from "./AuthorName";
 import Phrases from "./Phrases";
 import Tags from "./Tags";
 import WorkPicture from "./WorkPicture";
@@ -25,7 +26,9 @@ export default function WorkExhibit({ work }: { work: WorkSummary }) {
             <Phrases text={work.title} />
           </a>
         </h2>
-        <span className="work-by">{work.author.name}</span>
+        <span className="work-by">
+          <AuthorName author={work.author} />
+        </span>
         <p>{work.why}</p>
         {latest && (
           <div className="exhibit-record">

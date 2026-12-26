@@ -1,4 +1,5 @@
 import type { WorkSummary } from "../works";
+import AuthorName from "./AuthorName";
 import WorkStateMark from "./WorkStateMark";
 
 // One work on one line, for the home page, where the records stay the main thing.
@@ -11,7 +12,9 @@ export default function WorkLine({ work }: { work: WorkSummary }) {
       </h3>
       <p>{work.tagline}</p>
       <WorkStateMark state={work.state} />
-      <span className="work-by">{work.author.name}</span>
+      <span className="work-by">
+        <AuthorName author={work.author} />
+      </span>
     </article>
   );
 }
