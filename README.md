@@ -143,7 +143,6 @@ node scripts/work-card.ts scripts/work-cards/name.html public/images/name.png
 Chrome が既定の場所にないときは、環境変数 `CHROME` に実行ファイルのパスを入れます。
 描いたら、`/made/` と作品のページを開いて、模様が名前や一言にかかっていないかを目で確かめます。
 名前が長くてかかるときは、型の字を小さくするか、`accent` を書かずに模様を出さないようにします。
-トキカエの絵は、この型ができる前に描いたもので、元の HTML はありません。
 
 ### 外す
 
