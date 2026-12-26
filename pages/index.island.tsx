@@ -1,15 +1,11 @@
 import type { CSSProperties } from "react";
-import Photo from "#src/components/Photo";
-import RecordRow from "#src/components/RecordRow";
-import RecordText from "#src/components/RecordText";
+import RecordLine from "#src/components/RecordLine";
+import WorkShelf from "#src/components/WorkShelf";
 import { records } from "#src/records";
+import { works } from "#src/works";
 import { placeImage, taglineLines } from "#src/site";
 
-const [latest] = records;
-// Only a record with a photo gets the large two-column slot; without one,
-// the larger heading alone set it apart too little to be worth the gap.
-const featured = latest?.image ? latest : undefined;
-const listed = records.slice(featured ? 1 : 0, 4);
+const listed = records.slice(0, 4);
 
 export default function HomePage() {
   return (
@@ -35,32 +31,30 @@ export default function HomePage() {
         </div>
       </section>
 
-      {latest && (
+      {listed.length > 0 && (
         <section className="band">
           <div className="section-head">
             <h2>つくることの記録</h2>
             <span className="sub">完成したものだけでなく、つくっている途中のことも。</span>
           </div>
-          {featured?.image && (
-            <div className="feature">
-              <Photo src={featured.image} ratio="16 / 9" />
-              <div className="feature-body">
-                <RecordText record={featured} heading="h3" />
-              </div>
-            </div>
-          )}
-          {listed.length > 0 && (
-            <div className="rows">
-              {listed.map((record) => (
-                <RecordRow key={record.path} record={record} heading="h3" />
-              ))}
-            </div>
-          )}
-          {records.length > 1 && (
-            <a href="/making/" className="more">
-              つくることの記録の一覧へ →
-            </a>
-          )}
+          <div className="record-lines">
+            {listed.map((record) => (
+              <RecordLine key={record.path} record={record} />
+            ))}
+          </div>
+          <a href="/making/" className="more">
+            つくることの記録の一覧へ →
+          </a>
+        </section>
+      )}
+
+      {works.length > 0 && (
+        <section className="band">
+          <div className="section-head">
+            <h2>つくったもの</h2>
+            <span className="sub">できたものを、できるまでの記録と一緒に。</span>
+          </div>
+          <WorkShelf works={works.slice(0, 3)} />
         </section>
       )}
 

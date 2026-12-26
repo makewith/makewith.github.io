@@ -276,24 +276,6 @@ main > .band:last-child {
   font-size: 0.6875rem;
 }
 
-.feature {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2.5rem;
-  align-items: start;
-}
-.feature:has(+ .rows) {
-  padding-bottom: 3rem;
-  border-bottom: 1px solid var(--line);
-}
-.feature-body h3 {
-  font-size: 1.375rem;
-}
-.feature-body > p {
-  color: var(--muted);
-  font-size: 0.875rem;
-}
-
 .rows {
   max-width: 48rem;
 }
@@ -317,9 +299,6 @@ main > .band:last-child {
   margin-bottom: 0;
 }
 
-.return-body {
-  max-width: 40rem;
-}
 .return h2 {
   margin: 0 0 1.5rem;
 }
@@ -436,9 +415,6 @@ main > .band:last-child {
 }
 
 @media (max-width: 720px) {
-  .feature {
-    grid-template-columns: 1fr;
-  }
   .row {
     grid-template-columns: minmax(0, 1fr) 6rem;
     gap: 1rem;
@@ -466,6 +442,14 @@ main > .band:last-child {
 .record-line .record-title,
 .record-line .tags {
   margin-bottom: 0;
+}
+.return {
+  border-top: 0;
+}
+.return-body {
+  padding: 3rem;
+  border-radius: var(--radius-lg);
+  background: var(--surface);
 }
 
 .work-state {
@@ -721,6 +705,9 @@ main > .band:last-child {
   .record-line .record-meta {
     flex-direction: row;
     padding-top: 0;
+  }
+  .return-body {
+    padding: 2rem 1.5rem;
   }
   .work-top,
   .exhibit {
