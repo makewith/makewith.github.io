@@ -524,8 +524,12 @@ main > .band:last-child {
   order: 1;
 }
 .exhibit .record-title {
-  margin: 0.75rem 0 1rem;
+  margin: 0.75rem 0 0.25rem;
   font-size: 1.5rem;
+}
+.exhibit .work-by {
+  display: block;
+  margin-bottom: 1rem;
 }
 .exhibit p {
   margin: 0;
@@ -645,10 +649,20 @@ main > .band:last-child {
   margin: 0;
 }
 .work-line p {
-  grid-column: 2 / -1;
+  grid-column: 2;
   grid-row: 2;
   color: var(--muted);
   font-size: 0.8125rem;
+}
+.work-by {
+  color: var(--muted);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+}
+.work-line .work-by {
+  grid-column: 3;
+  grid-row: 2;
+  justify-self: end;
 }
 .hive {
   --cell: var(--surface);
@@ -700,6 +714,19 @@ main > .band:last-child {
   .made-head {
     grid-template-columns: 1fr;
     gap: 2rem;
+  }
+}
+@media (max-width: 480px) {
+  .work-line .record-title,
+  .work-line p {
+    grid-column: 2 / -1;
+  }
+  .work-line .work-state {
+    grid-column: 2;
+    grid-row: 3;
+  }
+  .work-line .work-by {
+    grid-row: 3;
   }
 }
 @media (max-width: 720px) {

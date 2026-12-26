@@ -25,6 +25,7 @@ export default function WorkExhibit({ work }: { work: WorkSummary }) {
             <Phrases text={work.title} />
           </a>
         </h2>
+        <span className="work-by">{work.author.name}</span>
         <p>{work.why}</p>
         {latest && (
           <div className="exhibit-record">

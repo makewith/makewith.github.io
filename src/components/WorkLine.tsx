@@ -11,6 +11,7 @@ export default function WorkLine({ work }: { work: WorkSummary }) {
       </h3>
       <p>{work.tagline}</p>
       <WorkStateMark state={work.state} />
+      <span className="work-by">{work.author.name}</span>
     </article>
   );
 }
