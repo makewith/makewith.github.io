@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { useFrontmatter } from "@void/md";
 import SiteFrame from "#src/components/SiteFrame";
+import AuthorName from "#src/components/AuthorName";
 import Phrases from "#src/components/Phrases";
 import RecordLine from "#src/components/RecordLine";
 import Tags from "#src/components/Tags";
@@ -48,13 +49,7 @@ export default function WorkLayout({ children }: { children: ReactNode }) {
               <div className="record-meta">
                 <span>つくった人</span>
                 <span>
-                  {work.author.url ? (
-                    <a href={work.author.url} target="_blank" rel="noreferrer">
-                      {work.author.name}
-                    </a>
-                  ) : (
-                    work.author.name
-                  )}
+                  <AuthorName author={work.author} />
                 </span>
               </div>
             </div>
