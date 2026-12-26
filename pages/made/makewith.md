@@ -1,6 +1,6 @@
 ---
 title: makewith.jp
-date: 2026-11-09
+date: 2026-10-29
 author: honbin
 authorUrl: https://honb.in
 layout: work
