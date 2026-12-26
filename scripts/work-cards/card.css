@@ -1,0 +1,50 @@
+@import "../../node_modules/@fontsource/zen-maru-gothic/700.css";
+
+html,
+body {
+  margin: 0;
+}
+body {
+  position: relative;
+  width: 1280px;
+  height: 640px;
+  overflow: hidden;
+  background: #f6f2ea;
+  color: #233042;
+  font-family: "Zen Maru Gothic";
+  font-weight: 700;
+}
+.top {
+  position: absolute;
+  top: 163px;
+  right: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  height: 220px;
+}
+.top img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50px;
+}
+.name {
+  margin-right: -0.08em;
+  font-size: 96px;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+.line {
+  position: absolute;
+  top: 426px;
+  right: 0;
+  left: 0;
+  font-size: 43px;
+  line-height: 64px;
+  letter-spacing: 0.06em;
+  text-align: center;
+  white-space: nowrap;
+}
