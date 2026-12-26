@@ -5,11 +5,13 @@ import RecordMeta from "#src/components/RecordMeta";
 import Tags from "#src/components/Tags";
 import Phrases from "#src/components/Phrases";
 import { readRecord } from "#src/record-frontmatter";
+import { works } from "#src/works";
 import "../style.css";
 
 // A named layout replaces the root layout, so it brings its own SiteFrame and styles.
 export default function ArticleLayout({ children }: { children: ReactNode }) {
   const record = readRecord(useFrontmatter());
+  const work = works.find((w) => w.path === record.made);
   return (
     <SiteFrame>
       <main>
@@ -22,9 +24,16 @@ export default function ArticleLayout({ children }: { children: ReactNode }) {
             <Tags tags={record.tags} />
           </header>
           {children}
-          <a href="/making/" className="more">
-            ← つくることの記録の一覧へ
-          </a>
+          <div className="more-links">
+            {work && (
+              <a href={work.path} className="more">
+                つくったもの「{work.title}」へ →
+              </a>
+            )}
+            <a href="/making/" className="more">
+              ← つくることの記録の一覧へ
+            </a>
+          </div>
         </article>
       </main>
     </SiteFrame>

@@ -4,6 +4,7 @@ date: 2026-10-27
 author: honbin
 authorUrl: https://honb.in
 layout: article
+made: /made/makewith/
 description: makewith.jp をつくり直しています。自分でものをつくりながら、この場所の形を少しずつ考えていきます。
 tags:
   - サイトづくり

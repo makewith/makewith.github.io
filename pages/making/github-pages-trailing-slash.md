@@ -4,6 +4,7 @@ date: 2026-11-09
 author: honbin
 authorUrl: https://honb.in
 layout: article
+made: /made/makewith/
 description: Void で書き出したページを GitHub Pages に置くと、スラッシュで終わる URL が 404 になりました。回避策でしのぎつつ issue を出したところ、Void 1.7.0 で設定ひとつで済むようになりました。
 tags:
   - サイトづくり

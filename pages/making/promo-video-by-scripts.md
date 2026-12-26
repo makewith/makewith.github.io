@@ -4,6 +4,7 @@ date: 2026-12-18
 author: honbin
 authorUrl: https://honb.in
 layout: article
+made: /made/tokikae/
 description: トキカエ(Tokikae)の紹介動画を、動画の編集ソフトを使わずに、スクリプトで組み立てました。Product Hunt と YouTube に置く横長のものと、App Store に置く縦長の日本語と英語を作った手順の記録です。
 image: /images/tokikae-promo-video.jpg
 tags:

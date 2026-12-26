@@ -4,6 +4,7 @@ date: 2026-12-17
 author: honbin
 authorUrl: https://honb.in
 layout: article
+made: /made/tokikae/
 description: 送り迎えの時間を出す iPhone アプリ「トキカエ(Tokikae)」を、初めて App Store に出しました。アプリを作るほかに、登録や手続き、審査でやったことの記録です。
 image: /images/tokikae.png
 tags:
