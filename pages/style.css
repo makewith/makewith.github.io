@@ -553,6 +553,15 @@ main > .band:last-child {
 .work-picture .photo {
   border-radius: var(--radius-lg);
 }
+/* A work's picture is drawn on white; on the dark page white glares, so it is tinted to the light page's cream. */
+@media (prefers-color-scheme: dark) {
+  .work-picture .photo {
+    background: #f6f2ea;
+  }
+  .work-picture .photo img {
+    mix-blend-mode: multiply;
+  }
+}
 .work-picture {
   position: relative;
   overflow: hidden;
