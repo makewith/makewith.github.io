@@ -23,7 +23,7 @@ const sliceOf = (char: string) => {
 
 describe("heroFontFiles", () => {
   it("picks the slice the browser uses for characters in more than one slice", () => {
-    expect(sliceOf("a")).toBe("zen-maru-gothic-latin-700-normal.woff2");
+    expect(sliceOf("a")).toBe("zen-maru-gothic-japanese-700-normal-2.woff2");
   });
 
   it("preloads exactly the slices that hold the tagline's characters", () => {
